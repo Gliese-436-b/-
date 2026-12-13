@@ -3,7 +3,7 @@ SIMU / Live Director
 
 观众在讲解中途追问时，司幕保留已经锁定的口播，合并同一商品的相近问题，在一组关联句结束后插入简答，再从原稿继续。
 
-[项目页](https://gliese-436-b.github.io/-/) · [产品与技术说明](manual.pdf) · [短片](simu90.mp4) · [展陈演示](simu180.mp4)
+[项目页](https://gliese-436-b.github.io/-/) · [毕业设计手册与技术说明 · 24 页](manual.pdf) · [短片](simu90.mp4) · [展陈演示](simu180.mp4)
 
 ## 运行文字互动版
 
