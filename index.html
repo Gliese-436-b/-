@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>司幕 · 数字人直播导播台</title><link rel="icon" href="mark.svg">
+<style>
+*{box-sizing:border-box}html{background:#f4f3ef;color:#1b1c20;font:15px Arial,"Microsoft YaHei",sans-serif}
+body{max-width:1320px;margin:auto;padding:0 5vw}nav,footer,.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+nav,footer{padding:24px 0;font-size:13px}nav{border-bottom:1px solid}a{color:inherit;text-underline-offset:5px}a:hover{color:#c43910}
+header,section{display:grid;grid-template-columns:1fr 1fr;gap:6vw;padding:6vw 0}header{align-items:end}
+h1{font-size:clamp(84px,12vw,175px);margin:0;line-height:1;letter-spacing:-.09em}h2{font-size:clamp(24px,3vw,43px);margin:16px 0 0;letter-spacing:-.05em}
+p{line-height:1.8;margin:0 0 16px;max-width:38em}p[lang]{color:#525354;line-height:1.5}video{width:100%;display:block;aspect-ratio:16/9;background:#18191d}
+.bar{padding:18px 0 48px}section,footer{border-top:1px solid #aaa}small{letter-spacing:.09em;color:#ac3815}b{font-size:26px}span{display:flex;align-items:center;gap:12px}
+@media(max-width:720px){header,section{grid-template-columns:1fr;padding:36px 0;gap:24px}.bar{font-size:13px}p{font-size:14px}}
+</style>
+<nav><span><img src="mark.svg" width="30" alt=""> SIMU　/　LIVE DIRECTOR</span><a href="manual.pdf">产品与技术说明 ↗</a></nav>
+<header><div><h1>司幕</h1><h2>数字人直播导播台设计</h2></div>
+<div><p>主播正讲穿搭，几位观众接连问起了手链的材质。哪一句说完可以插话？回答以后，从哪里继续？司幕为中小商家的数字人直播设计，将相同提问合并，在一组关联句结束后插入简答，再回到未讲完的原稿。</p>
+<p lang="en">SIMU is a live directing tool for small retailers using a virtual host. It groups similar questions, queues a reply at a natural break and returns to the next unsaid line. Operators can edit the script and reorder upcoming segments.</p></div></header>
+<video controls playsinline preload="metadata" src="simu90.mp4#t=1" aria-label="产品短片"></video>
+<div class="bar">01　产品短片　/　01:30<a download href="simu90.mp4">下载 MP4 ↓</a></div>
+<section><div><small>02　/　INTERACTIVE</small><h2>从弹幕到播报队列</h2></div><div>
+<p>在电脑上启动文字彩排，开场第一句时发送「这条是纯银的吗」。观察右侧队列。原先排在 04 的开场第 5 段移到 05，材质简答进入 04。</p>
+<p>浏览器本地运行，画面为静态预览。无需账号或麦克风。请使用虚构内容体验，编辑稿保存在本机。</p>
+<a href="desk.html">进入文字导播台 ↗</a>　　 <a download href="desk.html">获取完整文字版源码 ↓</a></div></section>
+<video controls playsinline preload="metadata" src="simu180.mp4#t=1" aria-label="展陈演示"></video>
+<div class="bar">03　展陈演示　/　03:00<a download href="simu180.mp4">下载 MP4 ↓</a></div>
+<section><div><small>04　/　MATCHED REPLAY</small><h2>1,728 条模拟提问</h2></div><div>
+<p>48 组相同评论流中，固定双段策略匹配 948 条，语意保护与同问优先组合匹配 1,138 条。标注连讲处的插答从 92 次降为 0 次。</p>
+<p>逐段插答匹配量更高，达到 1,471 条，同时有 285 次插答落在连讲处。数据来自模拟回放。一次回答覆盖多条提问时，逐条计数。</p><a href="manual.pdf" download>产品与技术说明　/　PDF · 24 页 ↓</a></div></section>
+<footer>SIMU　/　2026 <span><a href="README.md">运行与来源</a><a href="NOTICE">NOTICE</a><a href="LICENSE">AGPL-3.0</a></span></footer></html>
